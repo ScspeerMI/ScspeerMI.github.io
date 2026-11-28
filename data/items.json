@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-27",
+  "generated": "2026-11-28",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 990,
+      "count": 991,
       "first": "2022-01-17",
       "last": "2026-11-27",
       "type": "podcast"
@@ -15,9 +15,9 @@
       "name": "The Hub",
       "role": "Columnist",
       "outlet": "The Hub",
-      "count": 405,
+      "count": 406,
       "first": "2021-04-16",
-      "last": "2026-11-25",
+      "last": "2026-11-27",
       "type": "article"
     },
     {
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "type": "article",
+      "outlet": "The Hub",
+      "title": "Why Canada\u2019s conservative constitutionalists should be proud of their progress",
+      "date": "2026-11-27",
+      "url": "https://thehub.ca/2026/11/27/why-canadas-conservative-constitutionalists-should-be-happy/",
+      "byline": "Sean Speer",
+      "coauthored": false,
+      "series": "The Hub",
+      "role": "Columnist"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Rising violent crime in Canada and a constitutional crisis in Quebec?",
+      "date": "2026-11-27",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/rising-violent-crime-in-canada-and-a-constitutional-crisis-i",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b09e39a476431bd7a7e8990/media.mp3",
+      "duration": 50,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1795810234111-b598b781-fdae-4bfc-acf4-b024fda8fcda.jpeg",
+      "summary": "In this paid subscriber-only edition of The Roundtable, Rudyard Griffiths and Sean Speer examine two contrasting stories about law and order in Canada. They discuss the surge in violent home invasions in Toronto, critiqu"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
