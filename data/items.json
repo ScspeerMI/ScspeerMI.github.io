@@ -1,14 +1,14 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-12-01",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 991,
+      "count": 992,
       "first": "2022-01-17",
-      "last": "2026-11-27",
+      "last": "2026-11-30",
       "type": "podcast"
     },
     {
@@ -31,6 +31,23 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Developing Canada\u2019s North with ATCO",
+      "date": "2026-11-30",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/developing-canadas-north-with-atco",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b0d954a9f989e33dde47fc0/media.mp3",
+      "duration": 1849,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1796052355712-17a18de7-22a2-413a-ae26-1e000e437e86.jpeg",
+      "summary": "Sean Speer speaks with ATCO executives Adam Beattie and Jim Landon about developing Canada\u2019s North. They explore the unique challenges of northern construction, including extreme geography, limited infrastructure, and ti",
+      "youtube": "2o9NWQ-MX4s"
+    },
     {
       "type": "article",
       "outlet": "The Hub",
