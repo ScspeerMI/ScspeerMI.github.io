@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 992,
+      "count": 993,
       "first": "2022-01-17",
-      "last": "2026-11-30",
+      "last": "2026-12-02",
       "type": "podcast"
     },
     {
@@ -31,6 +31,23 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Is a Canada-U.S. trade deal finally coming at the G20?",
+      "date": "2026-12-02",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/is-a-canada-us-trade-deal-finally-coming-at-the-g20",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b10517c1473b4e433386267/media.mp3",
+      "duration": 908,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1796236384469-8ddf876e-8672-4c42-b1d7-9850f9a16548.jpeg",
+      "summary": "Rudyard Griffiths and Sean Speer examine signs that a Canada-U.S. interim trade deal could emerge around the upcoming G20 meeting. They weigh why the Carney government may want to act now, including auto tariff threats a",
+      "youtube": "eViAUsuOnaA"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
