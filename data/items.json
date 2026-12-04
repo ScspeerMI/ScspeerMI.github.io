@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 993,
+      "count": 995,
       "first": "2022-01-17",
-      "last": "2026-12-02",
+      "last": "2026-12-03",
       "type": "podcast"
     },
     {
@@ -31,6 +31,39 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Can Mark Carney hold his Liberal coalition together over Bill C-39?",
+      "date": "2026-12-03",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/can-mark-carney-hold-his-liberal-coalition-together-over-bil",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b11c10768ac1c6063381977/media.mp3",
+      "duration": 1322,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1796325655314-c9bc21eb-a8ec-447b-b749-33a178019a7f.jpeg",
+      "summary": "In this episode of Hub Politics , Amanda Galbraith, co-founder and president of Oyster Group, and David Coletto, founder and chair of Abacus Data, join Sean Speer to discuss Bill C-39, the Carney government\u2019s major proje",
+      "youtube": "G0_2k_j9yis"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Jason Kenney and Andrew Coyne: Is Canada facing a constitutional crisis?",
+      "date": "2026-12-03",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/jason-kenney-and-andrew-coyne-is-canada-facing-a-constitutio",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b1184ca68ac1c6063381976/media.mp3",
+      "duration": 4520,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1796310284037-3c9a8892-637a-4113-84d6-b3242a9a3a6e.jpeg",
+      "summary": "In this special live episode of Hub Dialogues , Sean Speer sits down with Globe and Mail columnist Andrew Coyne and former Alberta premier Jason Kenney to examine the year that was. They discuss Alberta separatism and th"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
