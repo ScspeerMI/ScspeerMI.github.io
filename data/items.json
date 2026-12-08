@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-08",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 996,
+      "count": 997,
       "first": "2022-01-17",
-      "last": "2026-12-04",
+      "last": "2026-12-07",
       "type": "podcast"
     },
     {
@@ -31,6 +31,23 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Timing is everything in politics': Why Carney's by-elections come before a trade deal",
+      "date": "2026-12-07",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b16f079211ae0db464d4ec3",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b16f079211ae0db464d4ec3/media.mp3",
+      "duration": 808,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/474dec34-4c2c-418d-ad40-bc0945d63ca8.jpg",
+      "summary": "The Brantford and Yorkton by-elections could decide the future of Pierre Poilievre's Conservative leadership and whether Mark Carney's Liberals expand their majority. On Hub Hits, publisher Rudyard Griffiths and editor-a",
+      "youtube": "7Kypv02jSfw"
+    },
     {
       "type": "article",
       "outlet": "The Hub",
