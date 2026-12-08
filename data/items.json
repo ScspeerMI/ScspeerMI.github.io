@@ -6,9 +6,9 @@
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 997,
+      "count": 998,
       "first": "2022-01-17",
-      "last": "2026-12-07",
+      "last": "2026-12-08",
       "type": "podcast"
     },
     {
@@ -24,13 +24,41 @@
       "name": "Manhattan Institute",
       "role": "Senior Fellow",
       "outlet": "City Journal",
-      "count": 29,
+      "count": 30,
       "first": "2026-04-16",
-      "last": "2026-11-24",
+      "last": "2026-12-08",
       "type": "article"
     }
   ],
   "items": [
+    {
+      "type": "article",
+      "outlet": "City Journal",
+      "title": "Amazon\u2019s Market Answer to Chinese AI",
+      "date": "2026-12-08",
+      "url": "https://www.city-journal.org/article/amazons-market-answer-to-chinese-ai",
+      "byline": "Sean Speer",
+      "coauthored": false,
+      "series": "Manhattan Institute",
+      "role": "Senior Fellow"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "By-election results: Carney's shift right bleeds votes to NDP but takes more from the Conservatives",
+      "date": "2026-12-08",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b1847436ff97a6041d79bd3",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b1847436ff97a6041d79bd3/media.mp3",
+      "duration": 1584,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/776c583b-fa32-4fa7-b045-23bd26693698.jpg",
+      "summary": "Federal by-election results put Pierre Poilievre's leadership in question after the Conservatives lose Brantford, while Mark Carney's Liberals add to their majority and the NDP wins in Quebec. On Hub Hits, Hub Publisher ",
+      "youtube": "-0e9niMpXQs"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
