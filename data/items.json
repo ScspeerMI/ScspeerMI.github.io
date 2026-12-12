@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1002,
+      "count": 1004,
       "first": "2022-01-17",
-      "last": "2026-12-10",
+      "last": "2026-12-11",
       "type": "podcast"
     },
     {
       "name": "The Hub",
       "role": "Columnist",
       "outlet": "The Hub",
-      "count": 408,
+      "count": 409,
       "first": "2021-04-16",
-      "last": "2026-12-09",
+      "last": "2026-12-11",
       "type": "article"
     },
     {
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "type": "article",
+      "outlet": "The Hub",
+      "title": "There\u2019s no defending Carney\u2019s statist Stellantis deal",
+      "date": "2026-12-11",
+      "url": "https://thehub.ca/2026/12/11/theres-no-defending-carneys-statist-stellantis-deal/",
+      "byline": "Sean Speer",
+      "coauthored": false,
+      "series": "The Hub",
+      "role": "Columnist"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "Paying Stellantis to keep Brampton idle is as dumb as a bag of hammers",
+      "date": "2026-12-11",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b1c59c3dec3a773eda2ccf6",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b1c59c3dec3a773eda2ccf6/media.mp3",
+      "duration": 505,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/b5331d4f-3248-4b03-b992-8287034f3b81.jpg",
+      "summary": "The governments of Canada and Ontario have reversed the sale of Stellantis's idle Brampton auto plant to a defence company, committing half a billion dollars in new subsidies with no plan to reopen it. On The Roundtable,",
+      "youtube": "2sMJIuzemUc"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "What the by-election results tell us about Carney's popularity and Poilievre's divided party",
+      "date": "2026-12-11",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b1c3e87dec3a773ed97f971",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b1c3e87dec3a773ed97f971/media.mp3",
+      "duration": 473,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/1a20e4c3-21cd-4a0a-a825-9c582df4a9bb.jpg",
+      "summary": "The Conservatives' by-election loss in Brantford raises the question of whether Pierre Poilievre can remain leader and what the results mean for Prime Minister Mark Carney's coalition. On Hub Politics , Sean Speer, The H",
+      "youtube": "sAxlv3BvT_Q"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
