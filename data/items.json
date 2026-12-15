@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1004,
+      "count": 1006,
       "first": "2022-01-17",
-      "last": "2026-12-11",
+      "last": "2026-12-14",
       "type": "podcast"
     },
     {
@@ -31,6 +31,40 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "How the 2008 meltdown broke the neoliberal consensus and brought socialism back",
+      "date": "2026-12-14",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b20618312f14f6e2f034d4d",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b20618312f14f6e2f034d4d/media.mp3",
+      "duration": 3255,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/cab49721-fd1e-4c4e-a46b-ecf5e00e5cb5.jpg",
+      "summary": "Ben Burgis, author and professor at Rutgers University, joins Hub editor-at-large Sean Speer on Hub Dialogues to discuss his book on how socialism could work in the real world and whether worker-controlled firms and publ",
+      "youtube": "MjX83zvKyqc"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Captured by diaspora politics': Why Canada let Modi hold a political rally in Toronto",
+      "date": "2026-12-14",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b2056d0a4ef7152c96acfc4",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b2056d0a4ef7152c96acfc4/media.mp3",
+      "duration": 896,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/b69e137c-c5b6-44ae-9623-1197d17efdd2.jpg",
+      "summary": "Indian Prime Minister Modi's political rally in Toronto raises questions about foreign interference, diaspora politics and the future of Canadian pluralism. On Hub Hits, Hub Publisher Rudyard Griffiths and Editor-at-Larg",
+      "youtube": "nWm4aQ5x1T0"
+    },
     {
       "type": "article",
       "outlet": "The Hub",
