@@ -6,9 +6,9 @@
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1006,
+      "count": 1008,
       "first": "2022-01-17",
-      "last": "2026-12-14",
+      "last": "2026-12-16",
       "type": "podcast"
     },
     {
@@ -31,6 +31,40 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Governing by crisis': How a cyber attack warning serves an expansive federal state",
+      "date": "2026-12-16",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b22e750979b58e62c1f42a4",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b22e750979b58e62c1f42a4/media.mp3",
+      "duration": 1122,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/f1f57471-3c73-4e70-8707-9d768309ebc5.jpg",
+      "summary": "Canada's cyber agency is warning Canadians to prepare for a catastrophic cyber attack, and the report raises questions about why Ottawa is alarming the public without evidence of a specific threat. On Hub Hits, Hub Publi",
+      "youtube": "wPklKjCzbXo"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Doing vandalism to it': Carney's G20 fiscal lecture and Canada's balance sheet",
+      "date": "2026-12-16",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b22cca898415c87905a0133",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b22cca898415c87905a0133/media.mp3",
+      "duration": 940,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/bcd9be4e-2d5e-4390-bb1e-27347d43a8a7.jpg",
+      "summary": "The G20 summit in Miami ends without a Canada-U.S. trade deal, as the threat of higher American tariffs looms early in the new year. On Hub Hits , Rudyard Griffiths and Sean Speer start with a summit photo that puts auto",
+      "youtube": "nG8-qW3TSNg"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
