@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1009,
+      "count": 1010,
       "first": "2022-01-17",
-      "last": "2026-12-16",
+      "last": "2026-12-18",
       "type": "podcast"
     },
     {
       "name": "The Hub",
       "role": "Columnist",
       "outlet": "The Hub",
-      "count": 409,
+      "count": 410,
       "first": "2021-04-16",
-      "last": "2026-12-11",
+      "last": "2026-12-18",
       "type": "article"
     },
     {
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "type": "article",
+      "outlet": "The Hub",
+      "title": "Paul Martin still had to do it",
+      "date": "2026-12-18",
+      "url": "https://thehub.ca/2026/12/18/paul-martin-still-had-to-do-it/",
+      "byline": "Sean Speer",
+      "coauthored": false,
+      "series": "The Hub",
+      "role": "Columnist"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Win or lose': Why the Maple Leafs explain Canada's competition problem",
+      "date": "2026-12-18",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b257f12c9a631d565028c19",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b257f12c9a631d565028c19/media.mp3",
+      "duration": 483,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/c5516771-0f1e-46f2-9a98-dd73bafd6951.jpg",
+      "summary": "Canada's economy underperforms because too many of its companies face no real market competition, and the Toronto Maple Leafs, profitable win or lose, show what that costs. On The Roundtable, Hub publisher Rudyard Griffi"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
