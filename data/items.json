@@ -1,23 +1,23 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1011,
+      "count": 1012,
       "first": "2022-01-17",
-      "last": "2026-12-21",
+      "last": "2026-12-22",
       "type": "podcast"
     },
     {
       "name": "The Hub",
       "role": "Columnist",
       "outlet": "The Hub",
-      "count": 410,
+      "count": 411,
       "first": "2021-04-16",
-      "last": "2026-12-18",
+      "last": "2026-12-22",
       "type": "article"
     },
     {
@@ -31,6 +31,34 @@
     }
   ],
   "items": [
+    {
+      "type": "article",
+      "outlet": "The Hub",
+      "title": "The net-benefits gap between seniors and working-age Canadians is nearly $32,000 per person\u2014and growing",
+      "date": "2026-12-22",
+      "url": "https://thehub.ca/2026/12/22/the-net-benefits-gap-between-seniors-and-working-age-canadians-is-nearly-32000-per-person-and-growing/",
+      "byline": "Sean Speer",
+      "coauthored": false,
+      "series": "The Hub",
+      "role": "Columnist"
+    },
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'As good as it gets?': Why 2027 may be tougher than 2026 for Mark Carney",
+      "date": "2026-12-22",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b2a9544780462613528bf08",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b2a9544780462613528bf08/media.mp3",
+      "duration": 499,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/ddad6c6a-31de-4ba4-9a9a-2adb81d18584.jpg",
+      "summary": "On Hub Politics , David Coletto, founder of Abacus Data, and Amanda Galbraith, co-founder of Oyster Group, join Sean Speer to discuss how Mark Carney's Liberals turned a minority into a majority in 2026 and whether 2027 ",
+      "youtube": "VIkVnTP70bM"
+    },
     {
       "type": "podcast",
       "outlet": "The Hub",
