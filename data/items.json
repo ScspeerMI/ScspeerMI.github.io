@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "cutoff_year": 2019,
   "series": [
     {
       "name": "Podcast appearances",
       "role": "Host, co-host, and guest",
       "outlet": "The Hub",
-      "count": 1012,
+      "count": 1013,
       "first": "2022-01-17",
-      "last": "2026-12-22",
+      "last": "2026-12-23",
       "type": "podcast"
     },
     {
@@ -31,6 +31,23 @@
     }
   ],
   "items": [
+    {
+      "type": "podcast",
+      "outlet": "The Hub",
+      "series": "Podcast appearances",
+      "role": "Host, co-host, and guest",
+      "title": "'Disappointingly thin': A look back at the government's poor track record on rising antisemitism",
+      "date": "2026-12-23",
+      "url": "https://shows.acast.com/hub-podcasts/episodes/6b2afcb93082a78ff0973aa3",
+      "byline": "",
+      "coauthored": false,
+      "recurring": true,
+      "audio": "https://sphinx.acast.com/p/open/s/69cc1a3992d007a7658eee4e/e/6b2afcb93082a78ff0973aa3/media.mp3",
+      "duration": 1318,
+      "image": "https://assets.pippa.io/shows/69cc1a3992d007a7658eee4e/10ca27ac-09fa-4030-968e-044bffd949e0.jpg",
+      "summary": "Rising antisemitism, crime, and immigration are testing Canadian pluralism, and authorities are failing to use the laws they already have to keep communities safe. On Hub Hits , Sean Speer and Stephen Staley look back on",
+      "youtube": "0I0s6_8ePtI"
+    },
     {
       "type": "article",
       "outlet": "The Hub",
